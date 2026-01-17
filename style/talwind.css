@@ -1,0 +1,12 @@
+@import "tailwindcss"
+
+module.exports = {
+  theme: {
+    extend: {
+      colors: {
+        customGray: '#3A3A3A',
+      },
+    },
+  },
+  plugins: [],
+}
